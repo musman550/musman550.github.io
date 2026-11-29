@@ -15,7 +15,7 @@
 - [girlfriend-automate](https://github.com/musman550/girlfriend-automate): Open-source AI SMS auto-reply assistant for Android (9+). Always labelled as AI. Groq + Gemini, approve mode, urgent/stop words. MIT.
 - [musfiraai-tools-backend](https://github.com/musman550/musfiraai-tools-backend): Free tool/automation/n8n workflow request backend for Musfiraai
 - [reverse-text](https://github.com/musman550/reverse-text): Reverse text by characters, by words or by lines in your browser, with correct handling of accents and symbols.
-- [password-generator](https://github.com/musman550/password-generator): Create strong random passwords in your browser, with adjustable length, character sets and an honest strength estimate.
+- [json-formatter](https://github.com/musman550/json-formatter): Format, minify and validate JSON in your browser, with exact large numbers, sorted keys and the line and column of the first error.
 
 ## Links
 - [GitHub profile](https://github.com/musman550)
