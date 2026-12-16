@@ -12,10 +12,10 @@
 - [musfira-oracle-status](https://github.com/musman550/musfira-oracle-status): Public status file: current live URL for Musfira AI Oracle backend (auto-updated, no sensitive data)
 - [talashly-monitor](https://github.com/musman550/talashly-monitor): Ping your Talashly server every 10 minutes and get a GitHub issue if it goes down
 - [musfiraai-mcp](https://github.com/musman550/musfiraai-mcp): musfiraai-mcp: MCP server for Musfiraai, enabling free custom tool requests, status checks, and n8n workflow integration via Claude clients
-- [remove-duplicate-lines](https://github.com/musman550/remove-duplicate-lines): Remove repeated lines from a list while keeping the first copy and the original order, with options for case, spaces and empty lines.
 - [word-counter](https://github.com/musman550/word-counter): Count words, characters, sentences and reading time as you type, with live limits for posts, messages and search snippets.
-- [hex-encoder-and-decoder](https://github.com/musman550/hex-encoder-and-decoder): Convert text to hexadecimal bytes or decode hex back to text in your browser, with spacing and upper or lower case choices.
 - [base64-encoder-and-decoder](https://github.com/musman550/base64-encoder-and-decoder): Encode text to Base64 or decode Base64 back to text in your browser, with URL-safe output and full Unicode support.
+- [remove-duplicate-lines](https://github.com/musman550/remove-duplicate-lines): Remove repeated lines from a list while keeping the first copy and the original order, with options for case, spaces and empty lines.
+- [hex-encoder-and-decoder](https://github.com/musman550/hex-encoder-and-decoder): Convert text to hexadecimal bytes or decode hex back to text in your browser, with spacing and upper or lower case choices.
 
 ## Links
 - [GitHub profile](https://github.com/musman550)
