@@ -12,10 +12,10 @@
 - [girlfriend-automate](https://github.com/musman550/girlfriend-automate): Open-source AI SMS auto-reply assistant for Android (9+). Always labelled as AI. Groq + Gemini, approve mode, urgent/stop words. MIT.
 - [musfiraai-mcp](https://github.com/musman550/musfiraai-mcp): musfiraai-mcp: MCP server for Musfiraai, enabling free custom tool requests, status checks, and n8n workflow integration via Claude clients
 - [talashly-monitor](https://github.com/musman550/talashly-monitor): Ping your Talashly server every 10 minutes and get a GitHub issue if it goes down
+- [text-to-binary](https://github.com/musman550/text-to-binary): Convert text to binary code and binary back to text, with full Unicode support, in your browser.
 - [word-counter](https://github.com/musman550/word-counter): Count words, characters, sentences and reading time as you type, with live limits for posts, messages and search snippets.
 - [base64-encoder-and-decoder](https://github.com/musman550/base64-encoder-and-decoder): Encode text to Base64 or decode Base64 back to text in your browser, with URL-safe output and full Unicode support.
 - [remove-duplicate-lines](https://github.com/musman550/remove-duplicate-lines): Remove repeated lines from a list while keeping the first copy and the original order, with options for case, spaces and empty lines.
-- [add-line-numbers](https://github.com/musman550/add-line-numbers): Add a number in front of every line of your text, with a start number, zero padding and a choice of separator.
 
 ## Links
 - [GitHub profile](https://github.com/musman550)
