@@ -4,18 +4,18 @@
 
 ## Main projects
 - [GitHub Traffic Analytics Dashboard](https://musman550.github.io/github-traffic-analytics-dashboard/): permanent history of GitHub views, clones and referrers; [llms.txt](https://musman550.github.io/github-traffic-analytics-dashboard/llms.txt), [open data](https://musman550.github.io/github-traffic-analytics-dashboard/data/)
-- [talashly](https://github.com/musman550/talashly): Self-hosted open-source search engine with its own crawler, RAG answers and multilingual support (Python). No third-party APIs.
 - [musman550.github.io](https://github.com/musman550/musman550.github.io): Host-root files (robots.txt, llms.txt, sitemap) for my GitHub Pages sites
+- [talashly](https://github.com/musman550/talashly): Self-hosted open-source search engine with its own crawler, RAG answers and multilingual support (Python). No third-party APIs.
 - [musfira-oracle-status](https://github.com/musman550/musfira-oracle-status): Public status file: current live URL for Musfira AI Oracle backend (auto-updated, no sensitive data)
 - [girlfriend-automate](https://github.com/musman550/girlfriend-automate): Open-source AI SMS auto-reply assistant for Android (9+). Always labelled as AI. Groq + Gemini, approve mode, urgent/stop words. MIT.
 - [musfiraai-mcp-server](https://github.com/musman550/musfiraai-mcp-server): Musfiraai MCP server — company info, services, FAQ, reviews, brands as MCP tools/resources/prompts
 - [musfiraai-free-tools](https://github.com/musman550/musfiraai-free-tools): Free, open source browser tools by musfiraai: no signup, no uploads. YouTube: Automate With Musfira AI
 - [base64-encoder-and-decoder](https://github.com/musman550/base64-encoder-and-decoder): Encode text to Base64 or decode Base64 back to text in your browser, with URL-safe output and full Unicode support.
 - [text-to-binary](https://github.com/musman550/text-to-binary): Convert text to binary code and binary back to text, with full Unicode support, in your browser.
-- [musfiraai-mcp](https://github.com/musman550/musfiraai-mcp): musfiraai-mcp: MCP server for Musfiraai, enabling free custom tool requests, status checks, and n8n workflow integration via Claude clients
 - [reverse-text](https://github.com/musman550/reverse-text): Reverse text by characters, by words or by lines in your browser, with correct handling of accents and symbols.
-- [word-counter](https://github.com/musman550/word-counter): Count words, characters, sentences and reading time as you type, with live limits for posts, messages and search snippets.
 - [password-generator](https://github.com/musman550/password-generator): Create strong random passwords in your browser, with adjustable length, character sets and an honest strength estimate.
+- [musfiraai-mcp](https://github.com/musman550/musfiraai-mcp): musfiraai-mcp: MCP server for Musfiraai, enabling free custom tool requests, status checks, and n8n workflow integration via Claude clients
+- [add-line-numbers](https://github.com/musman550/add-line-numbers): Add a number in front of every line of your text, with a start number, zero padding and a choice of separator.
 
 ## Links
 - [GitHub profile](https://github.com/musman550)
